@@ -1,0 +1,17 @@
+# HMM Wiki
+- [Home](https://github.com/hedge-dev/HMMCodes/wiki)
+- Codes
+  - [Getting started](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started)
+    - [Setting up a development environment](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started#setting-up-a-development-environment)
+    - [Writing codes](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started#writing-codes)
+      - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started#examples)
+      - [Optional attributes](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started#optional-attributes)
+    - [Memory](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started#memory)
+      - [Reading](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started#reading)
+        - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started#examples-1)
+      - [Writing](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started#writing)
+        - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started#examples-2)
+    - [Assembly injection](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started#assembly-injection)
+      - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started#examples-3)
+    - [Signature scanning](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started#signature-scanning)
+      - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started#examples-4)
