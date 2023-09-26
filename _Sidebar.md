@@ -15,3 +15,8 @@
       - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Features#examples-2)
     - [Signature scanning](https://github.com/hedge-dev/HMMCodes/wiki/Features#signature-scanning)
       - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Features#examples-3)
+    - [Preprocessor](https://github.com/hedge-dev/HMMCodes/wiki/Features#preprocessor)
+      - [Importing assemblies](https://github.com/hedge-dev/HMMCodes/wiki/Features#importing-assemblies)
+        - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Features#examples-4)
+      - [Macros](https://github.com/hedge-dev/HMMCodes/wiki/Features#macros)
+        - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Features#examples-5)
