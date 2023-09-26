@@ -55,3 +55,5 @@
       - [Helpers](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Helpers)
       - [LevelInfo](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-LevelInfo)
       - [Lua](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Lua)
+      - [Player](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Player)
+      - [PlayerEffect](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-PlayerEffect)
