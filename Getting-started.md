@@ -188,7 +188,6 @@ The following functions are available;
 ```csharp
 // Pattern length must be equal to mask length.
 IntPtr ScanSignature(byte[] pattern, string mask);
-
 long ScanSignature(string pattern, string mask);
 ```
 
