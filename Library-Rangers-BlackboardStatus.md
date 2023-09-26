@@ -3,7 +3,7 @@
 Provides access to `app::player::BlackboardStatus` from Sonic Frontiers.
 
 Functions;
-- `Data* Get()` - returns an unsafe pointer to an instance of `BlackboardStatus.Data`.
+- `Data* Get()` - returns a pointer to an instance of `BlackboardStatus.Data`.
 - `bool IsSuper()` - returns whether the current player is in their Super form.
 
 Macros;
