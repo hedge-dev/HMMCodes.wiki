@@ -8,9 +8,13 @@
   - [Examples](#examples-2)
 - [Signature scanning](#signature-scanning)
   - [Examples](#examples-3)
+- [Preprocessor](#preprocessor)
+  - [Importing assemblies](#importing-assemblies)
+    - [Examples](#examples-4)
+  - [Macros](#macros)
+    - [Examples](#examples-5)
 
 # Memory
-
 ## Reading
 The following functions are exposed for reading from a memory address;
 
@@ -125,4 +129,36 @@ long ScanSignature(string pattern, string mask);
 ```csharp
 // Write a NOP instruction where the pattern matches.
 WriteNop(ScanSignature("\xAA\xBB\xCC\x00\xDD\xEE", "xxx?xx"), 1);
+```
+
+# Preprocessor
+Codes use extended preprocessor features that aren't part of the C# language model.
+
+## Importing assemblies
+You can import a new assembly if it hasn't already been loaded with the base assemblies for the codes.
+
+### Examples
+
+```csharp
+// Loads the System.Numerics assembly.
+#load "System.Numerics.dll"
+
+using System.Numerics;
+```
+
+## Macros
+You can create macros just as you would in C/C++ to compact necessary chunks of code into a single line.
+
+### Examples
+
+```csharp
+#define MY_CONSTANT 1
+#define PRINT(in_str) Console.WriteLine(in_str)
+#define PRINT_MULTI(in_str, in_count) \
+    for (int i = 0; i < in_count; i++) \
+        Console.WriteLine(in_str);
+
+Code "Example Code" by "Hyper"
+PRINT(MY_CONSTANT); // Writes 1 to the console.
+PRINT_MULTI("Hello world!", 10) // Writes "Hello world!" 10 times to the console.
 ```
