@@ -39,3 +39,5 @@
       - [INI](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-INI)
       - [Logger](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-Logger)
       - [Memory](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-Memory)
+    - Sonic Frontiers
+      - [Blackboard](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Blackboard)
