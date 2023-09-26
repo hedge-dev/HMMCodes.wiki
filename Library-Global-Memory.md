@@ -14,3 +14,5 @@ Functions;
 
 Types;
 - `struct Pointer<T> where T : unmanaged` - used for providing unsafe pointer support to generics.
+  - Members;
+    - `T* pData` - an unsafe pointer to the unmanaged type.
