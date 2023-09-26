@@ -105,6 +105,7 @@ The following functions are exposed for writing to a memory address;
 void Write<T>(long address, T data) where T : unmanaged
 void Write<T>(long address, params T[] data) where T : unmanaged
 
+// Use WriteProtected for writing data to protected memory pages.
 void WriteProtected<T>(long address, T data) where T : unmanaged
 void WriteProtected<T>(long address, params T[] data) where T : unmanaged
 ```
@@ -187,6 +188,7 @@ The following functions are available;
 ```csharp
 // Pattern length must be equal to mask length.
 IntPtr ScanSignature(byte[] pattern, string mask);
+
 long ScanSignature(string pattern, string mask);
 ```
 
