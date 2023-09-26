@@ -14,7 +14,5 @@ Types;
 - `struct GameServiceStaticClass` - a struct representation of the static class for storing information about a game service.
   - Members;
     - `Helpers.UnmanagedString Name` - the name of this game service.
-    - `long pUnk1` - unknown pointer.
-    - `long pUnk2` - unknown pointer.
   - Functions;
     - `string ToString()` - returns the `Name` member.
