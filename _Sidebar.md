@@ -63,5 +63,6 @@
       - [Sonic](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Sonic)
       - [States](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-States)
       - [StringMapOperation](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-StringMapOperation)
+      - [Time](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Time)
     - Sonic Origins
       - [Reflection](https://github.com/hedge-dev/HMMCodes/wiki/Library-Hite-Reflection)
