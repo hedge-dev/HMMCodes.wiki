@@ -50,3 +50,4 @@
       - [GameMode](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-GameMode)
       - [GameObject](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-GameObject)
       - [GameService](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-GameService)
+      - [GOComponents](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-GOComponents)
