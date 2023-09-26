@@ -42,3 +42,4 @@
     - Sonic Frontiers
       - [Blackboard](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Blackboard)
       - [BlackboardBattle](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-BlackboardBattle)
+      - [BlackboardItem](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-BlackboardItem)
