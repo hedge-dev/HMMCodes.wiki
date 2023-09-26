@@ -158,7 +158,7 @@ You can create macros just as you would in C/C++ to compact necessary chunks of 
     for (int i = 0; i < in_count; i++) \
         Console.WriteLine(in_str);
 
-Code "Example Code" by "Hyper"
+Code "Example Code"
 PRINT(MY_CONSTANT); // Writes 1 to the console.
 PRINT_MULTI("Hello world!", 10) // Writes "Hello world!" 10 times to the console.
 ```
