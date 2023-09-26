@@ -25,3 +25,5 @@
     - [Writing libraries](https://github.com/hedge-dev/HMMCodes/wiki/Libraries#writing-libraries)
       - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Libraries#examples)
       - [Optional attributes](https://github.com/hedge-dev/HMMCodes/wiki/Libraries#optional-attributes)
+  - [Usage](https://github.com/hedge-dev/HMMCodes/wiki/Usage)
+    - [Static reference](https://github.com/hedge-dev/HMMCodes/wiki/Usage#static-reference)
