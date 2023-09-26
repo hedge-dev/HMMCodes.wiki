@@ -10,8 +10,8 @@ Functions;
 Types;
 - `struct Data` - a struct representation of `app::GameDocument`.
   - Members;
-    - `MoveArray<Memory.Pointer<GameObject.Data>> GameObjects` - an array of pointers to `hh::game::GameObject` instances.
-    - `MoveArray<Memory.Pointer<GameService.Data>> GameServices` - an array of pointers to `hh::game::GameService` instances.
+    - `MoveArray<Memory.Pointer<GameObject.Data>> GameObjects` - an array of unsafe pointers to `hh::game::GameObject` instances.
+    - `MoveArray<Memory.Pointer<GameService.Data>> GameServices` - an array of unsafe pointers to `hh::game::GameService` instances.
     - `MoveArray<long> GameManagerListeners` - an array of pointers to `hh::game::GameManagerListener` instances.
     - `MoveArray<long> GameObjectListeners` - an array of pointers to `hh::game::GameObjectListener` instances.
     - `MoveArray<long> ComponentListeners` - an array of pointers to `hh::game::ComponentListener` instances.
