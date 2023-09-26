@@ -1,5 +1,6 @@
 # Table of contents
 - [Static reference](#static-reference)
+- [Include reference](#include-reference)
 
 # Static reference
 To reference a library, you can use the `#lib` preprocessor directive.
@@ -57,5 +58,30 @@ Code "Example Code" by "Hyper"
 //
 {
     EL.MyFunction();
+}
+```
+
+# Include reference
+If your library contains macros, you can bring them over by using the `#include` preprocessor directive. This works just like it does in C/C++, it copies all of the code within the library scope into your code instead of using a reference.
+
+### Examples
+
+```csharp
+Library "ExampleLibrary" by "Hyper"
+{
+    #define EXAMPLE(in_str) MyFunction(in_str)
+
+    public void MyFunction(string in_str)
+    {
+        Console.WriteLine(in_str);
+    }
+}
+
+Code "Example Code" by "Hyper"
+//
+    #include "ExampleLibrary" noemit
+//
+{
+    EXAMPLE("Hello world!");
 }
 ```
