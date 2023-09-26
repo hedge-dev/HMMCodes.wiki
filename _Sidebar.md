@@ -20,3 +20,4 @@
         - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Features#examples-4)
       - [Macros](https://github.com/hedge-dev/HMMCodes/wiki/Features#macros)
         - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Features#examples-5)
+- [Libraries](https://github.com/hedge-dev/HMMCodes/wiki/Libraries)
