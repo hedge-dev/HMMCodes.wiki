@@ -21,3 +21,7 @@
       - [Macros](https://github.com/hedge-dev/HMMCodes/wiki/Features#macros)
         - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Features#examples-5)
 - [Libraries](https://github.com/hedge-dev/HMMCodes/wiki/Libraries)
+  - [Getting started](https://github.com/hedge-dev/HMMCodes/wiki/Libraries#getting-started)
+    - [Writing libraries](https://github.com/hedge-dev/HMMCodes/wiki/Libraries#writing-libraries)
+      - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Libraries#examples)
+      - [Optional attributes](https://github.com/hedge-dev/HMMCodes/wiki/Libraries#optional-attributes)
