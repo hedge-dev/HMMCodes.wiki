@@ -1,6 +1,6 @@
 # Converse
 
-Provides methods for manipulating `*.cnvrs-text` data.
+Provides methods for manipulating Converse data.
 
 Functions;
 - `string ReadAttributes(string in_text)` - parses Converse attributes from the input Unicode string and returns the input string where those attributes now have XML representation for interoperability with [Puyo Text Editor](https://github.com/nickworonekin/puyo-text-editor).
