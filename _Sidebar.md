@@ -58,3 +58,7 @@
       - [Player](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Player)
       - [PlayerEffect](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-PlayerEffect)
       - [Plugins](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Plugins)
+      - [Reflection](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Reflection)
+      - [Resources](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Resources)
+    - Sonic Origins
+      - [Reflection](https://github.com/hedge-dev/HMMCodes/wiki/Library-Hite-Reflection)
