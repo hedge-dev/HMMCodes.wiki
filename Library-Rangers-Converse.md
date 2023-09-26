@@ -13,3 +13,6 @@ Functions;
 - `void Redirect(string in_key, string in_text, bool in_isRawAttributes = false)` - redirects a string belonging to a specific key to a custom string (this will create a new string if the key does not exist).
 - `void Replace(string in_pattern, string in_replacement, bool in_isRegex = false, bool in_isRawAttributes = false)` - creates a string replacement event that replaces a substring in a Converse string when it gets loaded.
 - `void Restore(string in_key)` - unregisters a redirected key or replacement pattern from the event handler.
+
+Types;
+- `enum Language` - an enum representing the supported languages by Sonic Frontiers.
