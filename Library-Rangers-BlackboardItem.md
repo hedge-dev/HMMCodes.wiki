@@ -6,7 +6,7 @@ Functions;
 - `Data* Get()` - returns an unsafe pointer to an instance of `BlackboardItem.Data`.
 
 Types;
-- `Data` - a struct representation of `app::player::BlackboardBattle`.
+- `struct Data` - a struct representation of `app::player::BlackboardBattle`.
   - Members;
     - `Blackboard.BlackboardContent BlackboardContent` - an instance of `app::player::BlackboardContent`, the base class for `app::player::BlackboardItem`.
     - `int RingCapacity` - the maximum amount of rings the player can hold.
