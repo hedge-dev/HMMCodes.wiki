@@ -5,7 +5,8 @@
   - [Update](#update)
     - [Examples](#examples-1)
 
-# Initializer
+# Attributes
+## Initializer
 Using the `LibraryInitializer` attribute, you can mark a public function to be executed when your library is referenced.
 
 ### Examples
@@ -21,7 +22,7 @@ Library "ExampleLibrary" by "Hyper"
 }
 ```
 
-# Update
+## Update
 Using the `LibraryUpdate` attribute, you can mark a public function to be executed every frame.
 
 ### Examples
