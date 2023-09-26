@@ -1,4 +1,3 @@
-# Documentation
 - [Home](https://github.com/hedge-dev/HMMCodes/wiki)
 - Codes
   - [Getting started](https://github.com/hedge-dev/HMMCodes/wiki/Getting-started)
