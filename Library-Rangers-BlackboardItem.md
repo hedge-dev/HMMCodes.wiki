@@ -3,7 +3,7 @@
 Provides access to `app::player::BlackboardItem` from Sonic Frontiers.
 
 Functions;
-- `Data* Get()` - returns an unsafe pointer to an instance of `BlackboardItem.Data`.
+- `Data* Get()` - returns a pointer to an instance of `BlackboardItem.Data`.
 
 Types;
 - `struct Data` - a struct representation of `app::player::BlackboardBattle`.
