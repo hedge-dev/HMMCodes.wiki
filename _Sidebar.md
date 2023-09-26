@@ -60,5 +60,6 @@
       - [Plugins](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Plugins)
       - [Reflection](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Reflection)
       - [Resources](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Resources)
+      - [Sonic](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Sonic)
     - Sonic Origins
       - [Reflection](https://github.com/hedge-dev/HMMCodes/wiki/Library-Hite-Reflection)
