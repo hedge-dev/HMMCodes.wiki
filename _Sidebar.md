@@ -36,3 +36,4 @@
     - [Include reference](https://github.com/hedge-dev/HMMCodes/wiki/Usage#include-reference)
     - Global
       - [HMM](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-HMM)
+      - [INI](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-INI)
