@@ -33,6 +33,8 @@ The identifiers are the following;
 
 The identifier must be followed by a string literal for the code name.
 
+Your code should be written in C#, within the limitations of .NET Standard 2.0.
+
 ## Examples
 ```
 Code "Example Code"
