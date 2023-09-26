@@ -4,9 +4,9 @@
   - [Examples](#examples)
   - [Optional attributes](#optional-attributes)
 - [Memory](#memory)
-  - [Reading memory](#reading-memory)
+  - [Reading](#reading)
     - [Examples](#examples-1)
-  - [Writing memory](#writing-memory)
+  - [Writing](#writing)
     - [Examples](#examples-2)
 - [Assembly injection](#assembly-injection)
   - [Examples](#examples-3)
@@ -81,7 +81,7 @@ Patch "Example Patch"
 
 # Memory
 
-## Reading memory
+## Reading
 The following functions are exposed for reading from a memory address;
 
 ```csharp
@@ -98,7 +98,7 @@ T Read<T>(IntPtr address) where T : unmanaged
 Console.WriteLine(Read<float>(myLocation));
 ```
 
-## Writing memory
+## Writing
 The following functions are exposed for writing to a memory address;
 
 ```csharp
