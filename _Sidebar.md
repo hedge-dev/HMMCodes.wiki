@@ -40,6 +40,7 @@
       - [Logger](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-Logger)
       - [MathHelpers](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-MathHelpers)
       - [Memory](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-Memory)
+      - [VectorHelpers](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-VectorHelpers)
     - Sonic Frontiers
       - [Blackboard](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Blackboard)
       - [BlackboardBattle](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-BlackboardBattle)
