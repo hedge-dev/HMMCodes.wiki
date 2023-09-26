@@ -38,3 +38,4 @@
       - [HMM](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-HMM)
       - [INI](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-INI)
       - [Logger](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-Logger)
+      - [Memory](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-Memory)
