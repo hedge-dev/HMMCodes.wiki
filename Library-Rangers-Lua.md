@@ -5,7 +5,7 @@ Provides access to the Lua virtual machine used by Sonic Frontiers.
 Functions;
 - `void InitScriptSequence()` - initialises an `app::ScriptSequence` (this is called automatically when entering a new game mode).
 - `long GetState()` - returns a pointer to the current Lua state.
-- `(string ScriptName, long pResourceData) GetCurrentScriptResource()` - returns a tuple where the `string` is the Lua script name and the `long` is a pointer to its data.
+- `(string ScriptName, long pResourceData) GetCurrentScriptResource()` - returns a tuple pertaining to the current script resource info.
 - `string Peek(bool isOutput = true)` - peeks the current Lua script (this outputs to the console by default).
 - `LineHook CreateLineHook(string in_code, string in_scriptName, string in_pattern, HookBehavior in_behaviour, bool in_isRegex = false, RegexOptions in_regexOptions = default)` - hooks the specified Lua script and watches for a string pattern to replace it depending on the behaviour.
 - `LineHook CreateLineHook(string in_code, string in_pattern, HookBehavior in_behaviour, bool in_isRegex = false)` - hooks all Lua scripts and watches for a string pattern to replace it depending on the behaviour.
