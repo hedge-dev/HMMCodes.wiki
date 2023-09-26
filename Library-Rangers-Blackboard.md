@@ -11,4 +11,6 @@ Functions;
 
 Types;
 - `Data` - a struct representation of `app::player::Blackboard`.
+  - Members;
+    - `MoveArray<Memory.Pointer<BlackboardContent>> BlackboardContents` - an array of pointers to `app::player::BlackboardContent` classes.
 - `BlackboardContent` - a struct representation of `app::player::BlackboardContent`.
