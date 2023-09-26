@@ -10,7 +10,7 @@ Functions;
 - `T* GetPlayerBlackboardContent<T>()` - returns an unsafe pointer to a `BlackboardContent` struct obtained by the current player.
 
 Types;
-- `Data` - a struct representation of `app::player::Blackboard`.
+- `struct Data` - a struct representation of `app::player::Blackboard`.
   - Members;
     - `MoveArray<Memory.Pointer<BlackboardContent>> BlackboardContents` - an array of pointers to `app::player::BlackboardContent` classes.
-- `BlackboardContent` - a struct representation of `app::player::BlackboardContent`.
+- `struct BlackboardContent` - a struct representation of `app::player::BlackboardContent`.
