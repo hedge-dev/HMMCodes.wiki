@@ -52,3 +52,4 @@
       - [GameService](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-GameService)
       - [GOComponents](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-GOComponents)
       - [Helpers](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Helpers)
+      - [LevelInfo](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-LevelInfo)
