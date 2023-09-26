@@ -134,6 +134,8 @@ WriteNop(ScanSignature("\xAA\xBB\xCC\x00\xDD\xEE", "xxx?xx"), 1);
 # Preprocessor
 Codes use extended preprocessor features that aren't part of the C# language model.
 
+These must be placed at the beginning of your code.
+
 ## Importing assemblies
 You can import a new assembly if it hasn't already been loaded with the base assemblies for the codes.
 
