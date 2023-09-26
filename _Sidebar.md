@@ -34,3 +34,5 @@
   - [Usage](https://github.com/hedge-dev/HMMCodes/wiki/Usage)
     - [Static reference](https://github.com/hedge-dev/HMMCodes/wiki/Usage#static-reference)
     - [Include reference](https://github.com/hedge-dev/HMMCodes/wiki/Usage#include-reference)
+    - Global
+      - [HMM](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-HMM)
