@@ -27,16 +27,14 @@ Code "Example Code" by "Hyper"
 
 ***
 
-You can also avoid constantly writing the library's class name with the `using` directive.
+You can also avoid constantly writing the library's class name by using `#import` instead of `#lib`, which will automatically create a static using directive.
 
 ### Examples
 
 ```
 Code "Example Code" by "Hyper"
 //
-    #lib "ExampleLibrary"
-
-    using static ExampleLibrary;
+    #import "ExampleLibrary"
 //
 {
     MyFunction();
@@ -45,7 +43,7 @@ Code "Example Code" by "Hyper"
 
 ***
 
-Although, this is only recommended for libraries that won't have conflicting members, as two libraries containing members with identical names may conflict. To work around this, you can create aliases instead.
+Although, this is only recommended for libraries that don't have conflicting members, as two libraries containing members with identical names may conflict. To work around this, you can create aliases instead.
 
 ### Examples
 
