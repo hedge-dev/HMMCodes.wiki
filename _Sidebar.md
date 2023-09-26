@@ -45,3 +45,4 @@
       - [BlackboardItem](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-BlackboardItem)
       - [BlackboardStatus](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-BlackboardStatus)
       - [Collections](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Collections)
+      - [Converse](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Converse)
