@@ -23,7 +23,7 @@ Types;
 ### Animation
 
 Functions;
-- `void PlayAnimation(string in_animationName)` - plays an internal `*.asm` animation for the current player.
+- `void SetAnimation(string in_animationName)` - sets an internal `*.asm` animation for the current player.
 - `void SetAnimationParameter(string in_parameterName, float in_value)` - sets an internal `*.asm` parameter for the currently playing animation.
 
 ### Collision
