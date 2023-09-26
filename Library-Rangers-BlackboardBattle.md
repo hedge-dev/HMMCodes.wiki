@@ -6,7 +6,7 @@ Functions;
 - `Data* Get()` - returns an unsafe pointer to an instance of `BlackboardBattle.Data`.
 
 Types;
-- `Data` - a struct representation of `app::player::BlackboardBattle`.
+- `struct Data` - a struct representation of `app::player::BlackboardBattle`.
   - Members;
     - `Blackboard.BlackboardContent BlackboardContent` - an instance of `app::player::BlackboardContent`, the base class for `app::player::BlackboardBattle`.
     - `float PhantomRushAmount` - the value of the Phantom Rush gauge.
