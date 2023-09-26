@@ -35,6 +35,7 @@
     - [Static reference](https://github.com/hedge-dev/HMMCodes/wiki/Usage#static-reference)
     - [Include reference](https://github.com/hedge-dev/HMMCodes/wiki/Usage#include-reference)
     - Global
+      - [Bitwise](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-Bitwise)
       - [HMM](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-HMM)
       - [INI](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-INI)
       - [Logger](https://github.com/hedge-dev/HMMCodes/wiki/Library-Global-Logger)
@@ -68,3 +69,4 @@
       - [Time](https://github.com/hedge-dev/HMMCodes/wiki/Library-Rangers-Time)
     - Sonic Origins
       - [Reflection](https://github.com/hedge-dev/HMMCodes/wiki/Library-Hite-Reflection)
+      - [Resources](https://github.com/hedge-dev/HMMCodes/wiki/Library-Hite-Resources)
