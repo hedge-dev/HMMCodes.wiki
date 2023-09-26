@@ -5,7 +5,7 @@
     - [Writing codes](https://github.com/hedge-dev/HMMCodes/wiki/Codes#writing-codes)
       - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Codes#examples)
       - [Optional attributes](https://github.com/hedge-dev/HMMCodes/wiki/Codes#optional-attributes)
-  - [Features](https://github.com/hedge-dev/HMMCodes/wiki/Features)
+  - [Features](https://github.com/hedge-dev/HMMCodes/wiki/Code-Features)
     - [Memory](https://github.com/hedge-dev/HMMCodes/wiki/Features#memory)
       - [Reading](https://github.com/hedge-dev/HMMCodes/wiki/Features#reading)
         - [Examples](https://github.com/hedge-dev/HMMCodes/wiki/Features#examples)
