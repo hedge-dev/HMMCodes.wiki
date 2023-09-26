@@ -1,4 +1,4 @@
-# Table of Contents
+# Table of contents
 - [Setting up a development environment](#setting-up-a-development-environment)
 - [Writing codes](#writing-codes)
   - [Examples](#examples)
