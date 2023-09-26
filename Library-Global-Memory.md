@@ -3,7 +3,7 @@
 Provides extended memory manipulation methods.
 
 Functions;
-- `void Preserve(nint in_location, nint in_length, bool in_isPreservedOnce = true)` - preserves an amount memory at the specified location.
+- `void Preserve(nint in_location, nint in_length, bool in_isPreservedOnce = true)` - preserves an amount of memory at the specified location.
 - `void Restore(nint in_location)` - restores the preserved memory at the specified location.
 - `nint ReadCall(nint in_location)` - reads the address to the function being called by a `call` instruction at the specified location.
 - `nint ReadEffectiveAddress(nint in_location)` - reads the address being loaded into a register by a `lea` instruction at the specified location.
