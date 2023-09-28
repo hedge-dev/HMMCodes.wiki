@@ -1,4 +1,5 @@
 # BlackboardStatus
+Provides access to `app::player::BlackboardStatus` from Sonic Frontiers.
 ***
 ### `IS_STATE_FLAG(in_name)`
 #### Description
