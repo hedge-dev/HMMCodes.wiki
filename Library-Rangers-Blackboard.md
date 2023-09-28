@@ -23,7 +23,7 @@ A struct representation of `app::player::BlackboardContent`.
         #lib "BlackboardStatus"
     //
     {
-        var pBlackboardStatus = Blackboard. GetPlayerBlackboardContent<BlackboardStatus.Data>(pBlackboard)
+        var pBlackboardStatus = Blackboard.GetPlayerBlackboardContent<BlackboardStatus.Data>(pBlackboard)
 
         // Prints the name hash to the console.
         Console.WriteLine(((uint)pBlackboardStatus->GetNameHash().DynamicInvoke()).ToString("X"))
