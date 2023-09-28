@@ -1,35 +1,35 @@
 # Blackboard
-Provides access to `app::player::Blackboard` from Sonic Frontiers.
-***
 ### `struct Data`
 #### Description
 A struct representation of `app::player::Blackboard`.
 #### Members
 - ##### `MoveArray<Memory.Pointer<BlackboardContent>> BlackboardContents`
-	An array of pointers to `app::player::BlackboardContent` instances.
+	- ##### Description
+		An array of pointers to `app::player::BlackboardContent` instances.
 ***
 ### `struct BlackboardContent`
 #### Description
 A struct representation of `app::player::BlackboardContent`.
 #### Members
 - ##### `VFUNCTION_PTR(Data, 1, uint, GetNameHash)`
-	Gets the string hash pertaining to the name of this `app::player::BlackboardContent` type.
-- ##### Return Value
-	The string hash pertaining to the name of this `app::player::BlackboardContent` type.
-- ##### Example
-    ```csharp
-    Code
-    //
-        #lib "Blackboard"
-        #lib "BlackboardStatus"
-    //
-    {
-        var pBlackboardStatus = Blackboard.GetPlayerBlackboardContent<BlackboardStatus.Data>(pBlackboard)
+	- ##### Description
+		Gets the string hash pertaining to the name of this `app::player::BlackboardContent` type.
+	- ##### Return Value
+		The string hash pertaining to the name of this `app::player::BlackboardContent` type.
+	- ##### Example
+		```csharp
+        Code
+        //
+            #lib "Blackboard"
+            #lib "BlackboardStatus"
+        //
+        {
+            var pBlackboardStatus = Blackboard.GetPlayerBlackboardContent<BlackboardStatus.Data>(pBlackboard)
 
-        // Prints the name hash to the console.
-        Console.WriteLine((pBlackboardStatus->GetNameHash().DynamicInvoke()).ToString("X"))
-    }
-    ```
+            // Prints the name hash to the console.
+            Console.WriteLine(((uint)pBlackboardStatus->GetNameHash().DynamicInvoke()).ToString("X"))
+        }	
+		```
 ***
 ### `long GetBlackboardContent(Data* in_pBlackboard, string in_name)`
 #### Description
@@ -63,7 +63,7 @@ Code
 {
     var pBlackboard = Blackboard.GetPlayerBlackboard()
     var pBlackboardStatus = Blackboard.GetBlackboardContent<BlackboardStatus.Data>(pBlackboard)
-}
+}		
 ```
 ***
 ### `Data* GetPlayerBlackboard()`
