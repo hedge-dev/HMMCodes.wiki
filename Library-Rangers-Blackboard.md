@@ -20,13 +20,14 @@ A struct representation of `app::player::BlackboardContent`.
     ```csharp
     Code
     //
+        #lib "Blackboard"
         #lib "BlackboardStatus"
     //
     {
         var pBlackboardStatus = Blackboard.GetPlayerBlackboardContent<BlackboardStatus.Data>(pBlackboard)
 
         // Prints the name hash to the console.
-        Console.WriteLine(((uint)pBlackboardStatus->GetNameHash().DynamicInvoke()).ToString("X"))
+        Console.WriteLine((pBlackboardStatus->GetNameHash().DynamicInvoke()).ToString("X"))
     }
     ```
 ***
