@@ -1,16 +1,114 @@
 # Blackboard
-
 Provides access to `app::player::Blackboard` from Sonic Frontiers.
-
-Functions;
-- `long GetBlackboardContent(Data* in_pBlackboard, string in_name)` - returns a pointer to a class that inherits `app::player::BlackboardContent` obtained by the input `Blackboard.Data` struct by name.
-- `T* GetBlackboardContent<T>(Data* in_pBlackboard) where T : unmanaged` - returns a pointer to a `BlackboardContent` struct obtained by the input `Blackboard.Data` struct.
-- `Data* GetPlayerBlackboard()` - returns a pointer to `Blackboard.Data` obtained by the current player.
-- `long GetPlayerBlackboardContent(string in_name)` - returns a pointer to a class that inherits `app::player::BlackboardContent` obtained by the current player by name.
-- `T* GetPlayerBlackboardContent<T>()` - returns a pointer to a `BlackboardContent` struct obtained by the current player.
-
-Types;
-- `struct Data` - a struct representation of `app::player::Blackboard`.
-  - Members;
-    - `MoveArray<Memory.Pointer<BlackboardContent>> BlackboardContents` - an array of pointers to `app::player::BlackboardContent` instances.
-- `struct BlackboardContent` - a struct representation of `app::player::BlackboardContent`.
+***
+### `struct Data`
+#### Description
+A struct representation of `app::player::Blackboard`.
+#### Members
+- ##### `MoveArray<Memory.Pointer<BlackboardContent>> BlackboardContents`
+	An array of pointers to `app::player::BlackboardContent` instances.
+***
+### `struct BlackboardContent`
+#### Description
+A struct representation of `app::player::BlackboardContent`.
+#### Members
+- ##### `VFUNCTION_PTR(Data, 1, uint, GetNameHash)`
+	Gets the string hash pertaining to the name of this `app::player::BlackboardContent` type.
+- ##### Return Value
+	The string hash pertaining to the name of this `app::player::BlackboardContent` type.
+- ##### Example
+    ```csharp
+    Code
+    //
+        #lib "BlackboardStatus"
+    //
+    {
+        var pBlackboardStatus = Blackboard. GetPlayerBlackboardContent<BlackboardStatus.Data>(pBlackboard)
+        // Prints the name hash to the console.
+        Console.WriteLine((pBlackboardStatus->GetNameHash().DynamicInvoke()).ToString("X"))
+    }
+    ```
+***
+### `long GetBlackboardContent(Data* in_pBlackboard, string in_name)`
+#### Description
+Gets an instance of `app::player::BlackboardContent` obtained by the input `app::player::Blackboard` instance by name.
+#### Return Value
+A pointer to an instance of `app::player::BlackboardContent`.
+#### Example
+```csharp
+Code
+//
+    #lib "Blackboard"
+//
+{
+    var pBlackboard = Blackboard.GetPlayerBlackboard()
+    var pBlackboardStatus = Blackboard.GetBlackboardContent(pBlackboard, "BlackboardStatus")
+}
+```
+***
+### `T* GetBlackboardContent<T>(Data* in_pBlackboard) where T : unmanaged`
+#### Description
+Gets an instance of `app::player::BlackboardContent` obtained by the input `app::player::Blackboard` instance.
+#### Return Value
+A pointer to an instance of `app::player::BlackboardContent`.
+#### Example
+```csharp
+Code
+//
+    #lib "Blackboard"
+    #lib "BlackboardStatus"
+//
+{
+    var pBlackboard = Blackboard.GetPlayerBlackboard()
+    var pBlackboardStatus = Blackboard.GetBlackboardContent<BlackboardStatus.Data>(pBlackboard)
+}
+```
+***
+### `Data* GetPlayerBlackboard()`
+#### Description
+Gets an instance of `app::player::Blackboard` obtained by the current player.
+#### Return Value
+A pointer to an instance of `app::player::Blackboard`.
+#### Example
+```csharp
+Code
+//
+    #lib "Blackboard"
+//
+{
+    var pBlackboard = Blackboard.GetPlayerBlackboard()
+}
+```
+***
+### `long GetPlayerBlackboardContent(string in_name)`
+#### Description
+Gets an instance of `app::player::BlackboardContent` obtained by the current player by name.
+#### Return Value
+A pointer to an instance of `app::player::BlackboardContent`.
+#### Example
+```csharp
+Code
+//
+    #lib "Blackboard"
+//
+{
+    var pBlackboardStatus = Blackboard.GetPlayerBlackboardContent("BlackboardStatus")
+}
+```
+***
+### `T* GetPlayerBlackboardContent<T>() where T : unmanaged`
+#### Description
+Gets an instance of `app::player::BlackboardContent` obtained by the current player.
+#### Return Value
+A pointer to an instance of `app::player::BlackboardContent`.
+#### Example
+```csharp
+Code
+//
+    #lib "Blackboard"
+    #lib "BlackboardStatus"
+//
+{
+    var pBlackboardStatus = Blackboard.GetPlayerBlackboardContent<BlackboardStatus.Data>()
+}
+```
