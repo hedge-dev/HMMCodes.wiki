@@ -1,13 +1,32 @@
 # BlackboardItem
-
 Provides access to `app::player::BlackboardItem` from Sonic Frontiers.
-
-Functions;
-- `Data* Get()` - returns a pointer to an instance of `BlackboardItem.Data`.
-
-Types;
-- `struct Data` - a struct representation of `app::player::BlackboardBattle`.
-  - Members;
-    - `Blackboard.BlackboardContent BlackboardContent` - an instance of `app::player::BlackboardContent`, the base class for `app::player::BlackboardItem`.
-    - `int RingCapacity` - the maximum amount of rings the player can hold.
-    - `int RingCount` - the current ring count for the player.
+***
+### `struct Data`
+#### Description
+A struct representation of `app::player::BlackboardBattle`.
+#### Members
+- ##### `BlackboardContent BlackboardContent`
+	- ##### Description
+		An instance of `app::player::BlackboardContent`, the base class for `app::player::BlackboardItem`.
+- ##### `int RingCapacity`
+	- ##### Description
+		The maximum amount of rings the player can hold.
+- ##### `int RingCount`
+	- ##### Description
+		The current ring count for the player.
+***
+### `Data* Get()`
+#### Description
+Gets an instance of `app::player::BlackboardItem`.
+#### Return Value
+A pointer to an instance of `app::player::BlackboardItem`.
+#### Example
+```csharp
+Code
+//
+    #lib "BlackboardItem"
+//
+{
+    var pBlackboardItem = BlackboardItem.Get();
+}
+```
