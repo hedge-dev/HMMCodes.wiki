@@ -1,4 +1,6 @@
 # Blackboard
+Provides access to `app::player::Blackboard` from Sonic Frontiers.
+***
 ### `struct Data`
 #### Description
 A struct representation of `app::player::Blackboard`.
