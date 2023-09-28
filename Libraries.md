@@ -21,9 +21,24 @@ Library "ExampleLibrary"
 ```
 
 ## Optional attributes
-- `by` - not used by Hedge Mod Manager, but gives attribution to authors in case they should be contacted with reports.
+- `by` - used to give attribution to authors in case they should be contacted with reports.
   <h4>Example</h4>
   
   ```
   Library "ExampleLibrary" by "Hyper"
+  ```
+
+- `does` - used by the documentation generation tool for the description of the library.
+  <h4>Single Line Example</h4>
+  
+  ```
+  Library "ExampleLibrary" by "Hyper" does "A library to show examples with."
+  ```
+  <h4>Multiple Line Example</h4>
+  
+  ```
+  Library "ExampleLibrary" by "Hyper" does
+  /*
+  A library to show examples with, but also with multiple lines.
+  */
   ```
