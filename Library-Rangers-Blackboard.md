@@ -24,6 +24,7 @@ A struct representation of `app::player::BlackboardContent`.
     //
     {
         var pBlackboardStatus = Blackboard. GetPlayerBlackboardContent<BlackboardStatus.Data>(pBlackboard)
+
         // Prints the name hash to the console.
         Console.WriteLine((pBlackboardStatus->GetNameHash().DynamicInvoke()).ToString("X"))
     }
