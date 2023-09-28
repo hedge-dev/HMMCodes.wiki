@@ -24,16 +24,19 @@ A struct representation of `app::player::BlackboardContent`.
             #lib "BlackboardStatus"
         //
         {
-            var pBlackboardStatus = Blackboard.GetPlayerBlackboardContent<BlackboardStatus.Data>(pBlackboard)
+            var pBlackboardStatus = Blackboard.GetPlayerBlackboardContent<BlackboardStatus.Data>(pBlackboard);
 
             // Prints the name hash to the console.
-            Console.WriteLine(((uint)pBlackboardStatus->GetNameHash().DynamicInvoke()).ToString("X"))
-        }	
+            Console.WriteLine(((uint)pBlackboardStatus->GetNameHash().DynamicInvoke()).ToString("X"));
+        }
 		```
 ***
 ### `long GetBlackboardContent(Data* in_pBlackboard, string in_name)`
 #### Description
 Gets an instance of `app::player::BlackboardContent` obtained by the input `app::player::Blackboard` instance by name.
+#### Arguments
+- `in_pBlackboard` - An instance of `app::player::Blackboard`.
+- `in_name` - The name of the instance of `app::player::BlackboardContent` to find.
 #### Return Value
 A pointer to an instance of `app::player::BlackboardContent`.
 #### Example
@@ -43,14 +46,16 @@ Code
     #lib "Blackboard"
 //
 {
-    var pBlackboard = Blackboard.GetPlayerBlackboard()
-    var pBlackboardStatus = Blackboard.GetBlackboardContent(pBlackboard, "BlackboardStatus")
-}
+    var pBlackboard = Blackboard.GetPlayerBlackboard();
+    var pBlackboardStatus = Blackboard.GetBlackboardContent(pBlackboard, "BlackboardStatus");
+}		
 ```
 ***
 ### `T* GetBlackboardContent<T>(Data* in_pBlackboard) where T : unmanaged`
 #### Description
 Gets an instance of `app::player::BlackboardContent` obtained by the input `app::player::Blackboard` instance.
+#### Arguments
+- `in_pBlackboard` - An instance of `app::player::Blackboard`.
 #### Return Value
 A pointer to an instance of `app::player::BlackboardContent`.
 #### Example
@@ -61,9 +66,9 @@ Code
     #lib "BlackboardStatus"
 //
 {
-    var pBlackboard = Blackboard.GetPlayerBlackboard()
-    var pBlackboardStatus = Blackboard.GetBlackboardContent<BlackboardStatus.Data>(pBlackboard)
-}		
+    var pBlackboard = Blackboard.GetPlayerBlackboard();
+    var pBlackboardStatus = Blackboard.GetBlackboardContent<BlackboardStatus.Data>(pBlackboard);
+}
 ```
 ***
 ### `Data* GetPlayerBlackboard()`
@@ -78,13 +83,15 @@ Code
     #lib "Blackboard"
 //
 {
-    var pBlackboard = Blackboard.GetPlayerBlackboard()
+    var pBlackboard = Blackboard.GetPlayerBlackboard();
 }
 ```
 ***
 ### `long GetPlayerBlackboardContent(string in_name)`
 #### Description
 Gets an instance of `app::player::BlackboardContent` obtained by the current player by name.
+#### Arguments
+- `in_name` - The name of the instance of `app::player::BlackboardContent` to find.
 #### Return Value
 A pointer to an instance of `app::player::BlackboardContent`.
 #### Example
@@ -94,7 +101,7 @@ Code
     #lib "Blackboard"
 //
 {
-    var pBlackboardStatus = Blackboard.GetPlayerBlackboardContent("BlackboardStatus")
+    var pBlackboardStatus = Blackboard.GetPlayerBlackboardContent("BlackboardStatus");
 }
 ```
 ***
@@ -111,6 +118,6 @@ Code
     #lib "BlackboardStatus"
 //
 {
-    var pBlackboardStatus = Blackboard.GetPlayerBlackboardContent<BlackboardStatus.Data>()
+    var pBlackboardStatus = Blackboard.GetPlayerBlackboardContent<BlackboardStatus.Data>();
 }
 ```
